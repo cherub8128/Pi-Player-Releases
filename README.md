@@ -8,13 +8,15 @@
 
 **[최신 버전 내려받기](https://github.com/cherub8128/Pi-Player-Releases/releases/latest)** · **[Android — Google Play](https://play.google.com/store/apps/details?id=com.PiDimension.PiPlayer.viewer)** · [Pi-Dimension](https://pi-dimension.com/)
 
+**Windows — [Microsoft Store에서 Pi Player 설치](https://apps.microsoft.com/detail/9NRCQ7L8FV4Q)** (권장) · 경고 없이 설치되고 업데이트도 Store가 알아서 합니다. 아래 `.exe` 파일은 코드 서명이 없어 처음 실행할 때 SmartScreen 경고("Windows의 PC 보호")가 뜹니다. `추가 정보` → `실행`을 누르면 설치됩니다.
+
 이 저장소는 **설치 파일 배포용**입니다. 소스 코드는 공개하지 않습니다.
 
 ## 어떤 파일을 받으면 되나요?
 
 | 기기 | 선택할 파일 |
 | --- | --- |
-| Windows 10·11 (Intel·AMD 64비트) | `windows-x64-setup.exe` 권장 · 설치 없이 쓰려면 `windows-x64-portable.exe` |
+| Windows 10·11 (Intel·AMD 64비트) | [Microsoft Store](https://apps.microsoft.com/detail/9NRCQ7L8FV4Q) 권장 · 직접 설치는 `windows-x64-setup.exe` · 설치 없이 쓰려면 `windows-x64-portable.exe` |
 | Windows 11 ARM (Snapdragon 등) | `windows-arm64-setup.exe` · `windows-arm64-portable.exe` |
 | Apple Silicon Mac (M1 이후) | `mac-arm64.dmg` (또는 `mac-arm64.zip`) |
 | Intel Mac | `mac-x64.dmg` (또는 `mac-x64.zip`) |
@@ -93,7 +95,7 @@ This repository hosts installers only; the source code is not published.
 
 | Device | File |
 | --- | --- |
-| Windows 10/11, Intel/AMD 64-bit | `windows-x64-setup.exe` (recommended) or `windows-x64-portable.exe` |
+| Windows 10/11, Intel/AMD 64-bit | [Microsoft Store](https://apps.microsoft.com/detail/9NRCQ7L8FV4Q) (recommended), `windows-x64-setup.exe` or `windows-x64-portable.exe` |
 | Windows 11 on ARM | `windows-arm64-setup.exe` or `windows-arm64-portable.exe` |
 | Apple Silicon Mac | `mac-arm64.dmg` (or `.zip`) |
 | Intel Mac | `mac-x64.dmg` (or `.zip`) |
